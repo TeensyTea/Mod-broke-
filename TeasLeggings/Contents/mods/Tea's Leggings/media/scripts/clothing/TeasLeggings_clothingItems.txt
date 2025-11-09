@@ -1,0 +1,18 @@
+module Base
+{
+    item TeasLeggings
+    {
+        Type = Clothing,
+        DisplayName = Tea's Leggings,
+        ClothingItem = TeasLeggings,
+        BodyLocation = Pants,
+        IconsForTexture = blckLegIcon;brwnLegIcon;grenLegIcon;greyLegIcon;navyLegIcon;pinkLegIcon;redLegIcon,
+        BloodLocation = Trousers,
+        BiteDefense = 10,
+        ScratchDefense = 20,
+        Insulation = 0.6,
+        WindResistance = 0.6,
+	FabricType = Cotton,
+        WorldStaticModel = TeasLeggings_Ground,
+    }
+}

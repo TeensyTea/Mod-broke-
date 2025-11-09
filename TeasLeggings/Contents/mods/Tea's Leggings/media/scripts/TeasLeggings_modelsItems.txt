@@ -1,0 +1,8 @@
+module Base
+{
+    model TeasLeggings_Ground
+    {
+        mesh = worldItems/clothes/groundMesh,
+        scale = 1
+    }
+}
